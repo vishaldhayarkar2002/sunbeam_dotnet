@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FD255B9-437D-4D6F-90CD-80E23B612EF6}|06_Reflection\\06_Reflection.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day06\\day06_soln\\06_reflection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FD255B9-437D-4D6F-90CD-80E23B612EF6}|06_Reflection\\06_Reflection.csproj|solutionrelative:06_reflection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B516A6-A95D-4223-9022-EF16B3791932}|MathLib\\MathLib.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day06\\day06_soln\\mathlib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B516A6-A95D-4223-9022-EF16B3791932}|MathLib\\MathLib.csproj|solutionrelative:mathlib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B417F6E-F4EC-4817-BB0F-24E07F28F093}|05_Dynamic\\05_Dynamic.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day06\\day06_soln\\05_dynamic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B417F6E-F4EC-4817-BB0F-24E07F28F093}|05_Dynamic\\05_Dynamic.csproj|solutionrelative:05_dynamic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEAE5BCC-F2F2-45C8-94D3-2571D33D21C7}|04_Interfaces\\04_Interfaces.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day06\\day06_soln\\04_interfaces\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEAE5BCC-F2F2-45C8-94D3-2571D33D21C7}|04_Interfaces\\04_Interfaces.csproj|solutionrelative:04_interfaces\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79676F82-4121-4AD3-BEE4-E6B579F8E3BF}|03_GC_ResourceMgmt\\03_GC_ResourceMgmt.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day06\\day06_soln\\03_gc_resourcemgmt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79676F82-4121-4AD3-BEE4-E6B579F8E3BF}|03_GC_ResourceMgmt\\03_GC_ResourceMgmt.csproj|solutionrelative:03_gc_resourcemgmt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CDF909-BDFC-480F-ACF8-B7A5C90C92D1}|01_Serialization\\01_Serialization.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day06\\day06_soln\\01_serialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CDF909-BDFC-480F-ACF8-B7A5C90C92D1}|01_Serialization\\01_Serialization.csproj|solutionrelative:01_serialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5BD7A4-9BC9-4BD9-876A-6D2616F6595A}|02_Exceptions_Indexers_Enumerators\\02_Exceptions_Indexers_Enumerators.csproj|d:\\nilesh\\aug25\\dac\\dotnet\\day06\\day06_soln\\02_exceptions_indexers_enumerators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5BD7A4-9BC9-4BD9-876A-6D2616F6595A}|02_Exceptions_Indexers_Enumerators\\02_Exceptions_Indexers_Enumerators.csproj|solutionrelative:02_exceptions_indexers_enumerators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\MathLib\\Class1.cs",
+              "RelativeDocumentMoniker": "MathLib\\Class1.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\MathLib\\Class1.cs",
+              "RelativeToolTip": "MathLib\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T07:54:15.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\06_Reflection\\Program.cs",
+              "RelativeDocumentMoniker": "06_Reflection\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\06_Reflection\\Program.cs",
+              "RelativeToolTip": "06_Reflection\\Program.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwC0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:42:39.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\05_Dynamic\\Program.cs",
+              "RelativeDocumentMoniker": "05_Dynamic\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\05_Dynamic\\Program.cs",
+              "RelativeToolTip": "05_Dynamic\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwCkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:36:14.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\04_Interfaces\\Program.cs",
+              "RelativeDocumentMoniker": "04_Interfaces\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\04_Interfaces\\Program.cs",
+              "RelativeToolTip": "04_Interfaces\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAywCsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:31:41.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\03_GC_ResourceMgmt\\Program.cs",
+              "RelativeDocumentMoniker": "03_GC_ResourceMgmt\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\03_GC_ResourceMgmt\\Program.cs",
+              "RelativeToolTip": "03_GC_ResourceMgmt\\Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:27:43.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\02_Exceptions_Indexers_Enumerators\\Program.cs",
+              "RelativeDocumentMoniker": "02_Exceptions_Indexers_Enumerators\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\02_Exceptions_Indexers_Enumerators\\Program.cs",
+              "RelativeToolTip": "02_Exceptions_Indexers_Enumerators\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T01:23:12.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\01_Serialization\\Program.cs",
+              "RelativeDocumentMoniker": "01_Serialization\\Program.cs",
+              "ToolTip": "D:\\Nilesh\\Aug25\\DAC\\dotnet\\day06\\Day06_Soln\\01_Serialization\\Program.cs",
+              "RelativeToolTip": "01_Serialization\\Program.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA4wFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T11:48:16.893Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
