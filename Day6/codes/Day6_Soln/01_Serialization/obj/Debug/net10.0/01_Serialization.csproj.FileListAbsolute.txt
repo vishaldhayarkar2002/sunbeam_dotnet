@@ -1,0 +1,15 @@
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\bin\Debug\net10.0\01_Serialization.exe
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\bin\Debug\net10.0\01_Serialization.deps.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\bin\Debug\net10.0\01_Serialization.runtimeconfig.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\bin\Debug\net10.0\01_Serialization.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\bin\Debug\net10.0\01_Serialization.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Serialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Serialization.AssemblyInfoInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Serialization.AssemblyInfo.cs
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Serialization.csproj.CoreCompileInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Serialization.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\refint\01_Serialization.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Serialization.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Serialization.genruntimeconfig.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\ref\01_Serialization.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\01_Serialization\obj\Debug\net10.0\01_Seria.8300CF46.Up2Date

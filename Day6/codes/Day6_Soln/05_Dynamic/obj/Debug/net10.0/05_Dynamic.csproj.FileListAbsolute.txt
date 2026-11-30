@@ -1,0 +1,15 @@
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\bin\Debug\net10.0\05_Dynamic.exe
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\bin\Debug\net10.0\05_Dynamic.deps.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\bin\Debug\net10.0\05_Dynamic.runtimeconfig.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\bin\Debug\net10.0\05_Dynamic.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\bin\Debug\net10.0\05_Dynamic.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.AssemblyInfoInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.AssemblyInfo.cs
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.csproj.CoreCompileInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\refint\05_Dynamic.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.genruntimeconfig.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\ref\05_Dynamic.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\05_Dynamic\obj\Debug\net10.0\05_Dynamic.csproj.Up2Date

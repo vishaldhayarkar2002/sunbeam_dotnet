@@ -1,0 +1,15 @@
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\bin\Debug\net10.0\02_Exception_Indexers_Enumerators.exe
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\bin\Debug\net10.0\02_Exception_Indexers_Enumerators.deps.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\bin\Debug\net10.0\02_Exception_Indexers_Enumerators.runtimeconfig.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\bin\Debug\net10.0\02_Exception_Indexers_Enumerators.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\bin\Debug\net10.0\02_Exception_Indexers_Enumerators.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Exception_Indexers_Enumerators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Exception_Indexers_Enumerators.AssemblyInfoInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Exception_Indexers_Enumerators.AssemblyInfo.cs
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Exception_Indexers_Enumerators.csproj.CoreCompileInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Exception_Indexers_Enumerators.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\refint\02_Exception_Indexers_Enumerators.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Exception_Indexers_Enumerators.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Exception_Indexers_Enumerators.genruntimeconfig.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\ref\02_Exception_Indexers_Enumerators.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\02_Exception_Indexers_Enumerators\obj\Debug\net10.0\02_Excep.F480F6B1.Up2Date

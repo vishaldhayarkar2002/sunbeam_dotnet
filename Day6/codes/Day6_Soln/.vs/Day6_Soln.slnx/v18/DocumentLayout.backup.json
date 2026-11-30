@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE65C4C-B1D6-4B9E-98A9-7BACE3A3A3F5}|06_Reflection\\06_Reflection.csproj|c:\\users\\sunbeam\\desktop\\codes\\day6\\day6_soln\\06_reflection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE65C4C-B1D6-4B9E-98A9-7BACE3A3A3F5}|06_Reflection\\06_Reflection.csproj|solutionrelative:06_reflection\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{159F94D3-9612-4F22-9136-65629326F017}|05_Dynamic\\05_Dynamic.csproj|c:\\users\\sunbeam\\desktop\\codes\\day6\\day6_soln\\05_dynamic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{159F94D3-9612-4F22-9136-65629326F017}|05_Dynamic\\05_Dynamic.csproj|solutionrelative:05_dynamic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA996D0-D2E1-40B2-9375-A46AD4E3B245}|04_Interface\\04_Interface.csproj|c:\\users\\sunbeam\\desktop\\codes\\day6\\day6_soln\\04_interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BA996D0-D2E1-40B2-9375-A46AD4E3B245}|04_Interface\\04_Interface.csproj|solutionrelative:04_interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFC7367A-C2C1-4ED7-8CFA-75C9AF1D4C6C}|03_GC_ResourceMgmt\\03_GC_ResourceMgmt.csproj|c:\\users\\sunbeam\\desktop\\codes\\day6\\day6_soln\\03_gc_resourcemgmt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFC7367A-C2C1-4ED7-8CFA-75C9AF1D4C6C}|03_GC_ResourceMgmt\\03_GC_ResourceMgmt.csproj|solutionrelative:03_gc_resourcemgmt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F766F0E1-84AF-4718-9F29-87D15DA4FB86}|02_Exception_Indexers_Enumerators\\02_Exception_Indexers_Enumerators.csproj|c:\\users\\sunbeam\\desktop\\codes\\day6\\day6_soln\\02_exception_indexers_enumerators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F766F0E1-84AF-4718-9F29-87D15DA4FB86}|02_Exception_Indexers_Enumerators\\02_Exception_Indexers_Enumerators.csproj|solutionrelative:02_exception_indexers_enumerators\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4574F138-3DE1-4EDC-AB38-EEAFB87F0E9B}|01_Serialization\\01_Serialization.csproj|c:\\users\\sunbeam\\desktop\\codes\\day6\\day6_soln\\01_serialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4574F138-3DE1-4EDC-AB38-EEAFB87F0E9B}|01_Serialization\\01_Serialization.csproj|solutionrelative:01_serialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\06_Reflection\\Program.cs",
+              "RelativeDocumentMoniker": "06_Reflection\\Program.cs",
+              "ToolTip": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\06_Reflection\\Program.cs",
+              "RelativeToolTip": "06_Reflection\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIBBwBEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:56:46.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\05_Dynamic\\Program.cs",
+              "RelativeDocumentMoniker": "05_Dynamic\\Program.cs",
+              "ToolTip": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\05_Dynamic\\Program.cs",
+              "RelativeToolTip": "05_Dynamic\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:21:56.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\04_Interface\\Program.cs",
+              "RelativeDocumentMoniker": "04_Interface\\Program.cs",
+              "ToolTip": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\04_Interface\\Program.cs",
+              "RelativeToolTip": "04_Interface\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwEEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T05:39:27.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\03_GC_ResourceMgmt\\Program.cs",
+              "RelativeDocumentMoniker": "03_GC_ResourceMgmt\\Program.cs",
+              "ToolTip": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\03_GC_ResourceMgmt\\Program.cs",
+              "RelativeToolTip": "03_GC_ResourceMgmt\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA0wCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T05:22:02.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\02_Exception_Indexers_Enumerators\\Program.cs",
+              "RelativeDocumentMoniker": "02_Exception_Indexers_Enumerators\\Program.cs",
+              "ToolTip": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\02_Exception_Indexers_Enumerators\\Program.cs",
+              "RelativeToolTip": "02_Exception_Indexers_Enumerators\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAiwFgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T03:20:59.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\01_Serialization\\Program.cs",
+              "RelativeDocumentMoniker": "01_Serialization\\Program.cs",
+              "ToolTip": "C:\\Users\\sunbeam\\Desktop\\codes\\Day6\\Day6_Soln\\01_Serialization\\Program.cs",
+              "RelativeToolTip": "01_Serialization\\Program.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAUwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T02:52:47.368Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

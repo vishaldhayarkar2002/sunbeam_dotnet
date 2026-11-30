@@ -1,0 +1,503 @@
+C# MCQs – Set 1
+
+1. Which of the following is the default underlying type of an enum in C#?
+
+A. short
+B. int
+C. long
+D. byte
+
+Answer: B. int
+Explanation: By default, an enum uses System.Int32 as its underlying type.
+
+2. Which of the following is a reference type in C#?
+
+A. int
+B. double
+C. string
+D. bool
+
+Answer: C. string
+Explanation: string is an alias for System.String, which is a reference type.
+
+3. Where are objects of a class generally allocated?
+
+A. Stack
+B. Heap
+C. CPU register
+D. Static memory only
+
+Answer: B. Heap
+Explanation: Class instances are generally allocated on the managed heap.
+
+4. Which keyword is used to pass an argument by reference?
+
+A. out
+B. ref
+C. params
+D. this
+
+Answer: B. ref
+Explanation: ref allows a method to read and modify the caller's variable.
+
+5. Which keyword allows a method to assign a value to an output parameter?
+
+A. ref
+B. this
+C. out
+D. base
+
+Answer: C. out
+Explanation: An out parameter must be assigned before the method returns.
+
+6. Which keyword is used to prevent a class from being inherited?
+
+A. static
+B. sealed
+C. abstract
+D. virtual
+
+Answer: B. sealed
+Explanation: A sealed class cannot be used as a base class.
+
+7. Can a sealed class contain static methods?
+
+A. Yes
+B. No
+C. Only private methods
+D. Only abstract methods
+
+Answer: A. Yes
+Explanation: A sealed class can contain ordinary instance and static members.
+
+8. Which keyword is used to declare a compile-time constant?
+
+A. readonly
+B. static
+C. const
+D. volatile
+
+Answer: C. const
+Explanation: A const field must be initialized with a compile-time constant expression.
+
+9. Where can a readonly instance field be assigned?
+
+A. Only inside ordinary methods
+B. At declaration or inside an instance constructor
+C. Anywhere in the class
+D. Only inside a static constructor
+
+Answer: B. At declaration or inside an instance constructor
+Explanation: A readonly instance field can be assigned at declaration or in an instance constructor.
+
+10. Which statement about a static constructor is correct?
+
+A. It can have parameters
+B. It can have an access modifier
+C. It is called automatically
+D. It can be overloaded
+
+Answer: C. It is called automatically
+Explanation: The runtime invokes a static constructor during type initialization.
+
+11. What is the main purpose of an extension method?
+
+A. To modify the original class
+B. To add callable functionality to an existing type without modifying it
+C. To create an abstract class
+D. To override a private method
+
+Answer: B. To add callable functionality to an existing type without modifying it
+Explanation: Extension methods provide additional method syntax for an existing type.
+
+12. Which keyword is required in the first parameter of a traditional extension method?
+
+A. base
+B. ref
+C. this
+D. static
+
+Answer: C. this
+Explanation: The this modifier identifies the type being extended.
+
+13. Extension methods must be declared inside which type?
+
+A. Any class
+B. Static class
+C. Abstract class
+D. Sealed instance class
+
+Answer: B. Static class
+Explanation: Traditional extension methods must be declared as static methods inside a non-nested static class.
+
+14. What does the following statement do?
+
+object obj = 10;
+
+A. Unboxing
+B. Boxing
+C. Inheritance
+D. Casting to string
+
+Answer: B. Boxing
+Explanation: The integer value type is boxed into an object reference.
+
+15. What is unboxing?
+
+A. Converting a reference type into a value type
+B. Converting a value type into a reference type
+C. Converting an integer into a string
+D. Converting a class into an interface
+
+Answer: A. Converting a reference type into a value type
+Explanation: Unboxing extracts a value type from a boxed object.
+
+16. Which of the following is a value type?
+
+A. Array
+B. Class
+C. Struct
+D. Interface
+
+Answer: C. Struct
+Explanation: Structures are value types in C#.
+
+17. Which of the following is a reference type?
+
+A. enum
+B. struct
+C. array
+D. int
+
+Answer: C. array
+Explanation: Arrays are reference types, even when they contain value-type elements.
+
+18. Which keyword is used to define a structure?
+
+A. class
+B. struct
+C. interface
+D. enum
+
+Answer: B. struct
+Explanation: The struct keyword declares a value type.
+
+19. Which statement about an interface in C# is correct?
+
+A. It can contain only fields
+B. It can declare properties
+C. It cannot contain methods
+D. It must have a constructor
+
+Answer: B. It can declare properties
+Explanation: Interfaces can declare properties, methods, events and other supported members.
+
+20. Does declaring an interface property automatically create a backing field?
+
+A. Yes
+B. No
+C. Only for integer properties
+D. Only for static properties
+
+Answer: B. No
+Explanation: An interface declares a property contract; it does not create an instance backing field.
+
+21. What is an auto-implemented property?
+
+A. A property with no accessors
+B. A property whose backing field is generated by the compiler
+C. A property that must be static
+D. A property that cannot be read
+
+Answer: B. A property whose backing field is generated by the compiler
+Explanation: The compiler generates the backing field for an auto-property.
+
+22. Which keyword is used to access a base class member?
+
+A. this
+B. base
+C. super
+D. parent
+
+Answer: B. base
+Explanation: base accesses members of the immediate base class.
+
+23. Which keyword allows a derived class to override a base class method?
+
+A. static
+B. sealed
+C. override
+D. new
+
+Answer: C. override
+Explanation: The override keyword provides a new implementation of a virtual or abstract base member.
+
+24. Which keyword is used to allow a method to be overridden?
+
+A. virtual
+B. sealed
+C. private
+D. const
+
+Answer: A. virtual
+Explanation: A virtual method supports runtime polymorphism through overriding.
+
+25. Which keyword is used to declare an abstract class?
+
+A. virtual
+B. abstract
+C. sealed
+D. static
+
+Answer: B. abstract
+Explanation: An abstract class cannot be instantiated directly.
+
+26. Can an abstract class contain a constructor?
+
+A. Yes
+B. No
+C. Only a static constructor
+D. Only a private constructor
+
+Answer: A. Yes
+Explanation: Abstract classes can have constructors, which are invoked during derived-class object construction.
+
+27. Which keyword is used to declare a partial class?
+
+A. split
+B. partial
+C. separate
+D. multiple
+
+Answer: B. partial
+Explanation: The partial keyword allows a class definition to be divided across multiple files or declarations.
+
+28. Can partial class declarations be placed in different files?
+
+A. Yes
+B. No
+C. Only in different assemblies
+D. Only in different namespaces
+
+Answer: A. Yes
+Explanation: Partial declarations can be distributed across multiple files within the same compilation.
+
+29. What is the scope of a global using directive?
+
+A. Only the current method
+B. Only the current class
+C. The entire compilation unit/assembly
+D. Only the current namespace block
+
+Answer: C. The entire compilation unit/assembly
+Explanation: A global using directive applies across the compilation.
+
+30. Which keyword is used to declare a namespace-level alias?
+
+A. using
+B. namespace
+C. alias
+D. import
+
+Answer: A. using
+Explanation: A using alias gives another name to a namespace or type.
+
+31. Which of the following is the C# compiler in the .NET SDK?
+
+A. javac
+B. csc
+C. gcc
+D. tsc
+
+Answer: B. csc
+Explanation: csc is the C# compiler.
+
+32. What does IL stand for?
+
+A. Internal Language
+B. Intermediate Language
+C. Integrated Language
+D. Instruction Library
+
+Answer: B. Intermediate Language
+Explanation: C# source code is compiled into Intermediate Language (IL).
+
+33. Which component executes IL by compiling it into native machine code?
+
+A. CTS
+B. JIT compiler
+C. CLS
+D. BCL
+
+Answer: B. JIT compiler
+Explanation: The Just-In-Time compiler compiles IL into native code for execution.
+
+34. What does CLR stand for?
+
+A. Common Language Runtime
+B. Common Library Reference
+C. Compiled Language Runtime
+D. Common Language Repository
+
+Answer: A. Common Language Runtime
+Explanation: CLR provides the managed execution environment for .NET applications.
+
+35. What is the main responsibility of the garbage collector?
+
+A. Compile source code
+B. Manage memory by reclaiming unreachable objects
+C. Create namespaces
+D. Generate IL code
+
+Answer: B. Manage memory by reclaiming unreachable objects
+Explanation: The garbage collector reclaims memory occupied by objects that are no longer reachable.
+
+36. What does CTS stand for?
+
+A. Common Type System
+B. Common Technical Structure
+C. Compiled Type System
+D. Common Transfer System
+
+Answer: A. Common Type System
+Explanation: CTS defines how types are declared and used in the .NET environment.
+
+37. What does CLS stand for?
+
+A. Common Language Specification
+B. Common Library System
+C. Compiled Language Standard
+D. Common Linking Structure
+
+Answer: A. Common Language Specification
+Explanation: CLS defines a set of rules that .NET languages follow for interoperability.
+
+38. Which of the following is part of the .NET Base Class Library?
+
+A. System.IO
+B. System.BrowserOnly
+C. System.HardwareOnly
+D. System.CompilerOnly
+
+Answer: A. System.IO
+Explanation: System.IO provides types for file and stream input/output.
+
+39. Which namespace contains collection types such as List<T>?
+
+A. System.IO
+B. System.Collections.Generic
+C. System.Threading
+D. System.Reflection
+
+Answer: B. System.Collections.Generic
+Explanation: Generic collection types such as List<T> and Dictionary<TKey,TValue> are provided in this namespace.
+
+40. What does var represent in C#?
+
+A. Dynamic typing
+B. Compile-time type inference
+C. A reference to object
+D. A nullable variable
+
+Answer: B. Compile-time type inference
+Explanation: The compiler infers the variable's type from its initializer.
+
+41. Which statement about a variable declared using var is correct?
+
+A. Its type can change at runtime
+B. It must be initialized when declared
+C. It can only store strings
+D. It is always an object
+
+Answer: B. It must be initialized when declared
+Explanation: The compiler needs an initializer to infer the type.
+
+42. Which operator is called the null-coalescing operator?
+
+A. ?.
+B. ??
+C. !
+D. =>
+
+Answer: B. ??
+Explanation: ?? returns the left operand if it is non-null; otherwise, it returns the right operand.
+
+43. What is the purpose of the null-conditional operator?
+
+A. To assign null
+B. To safely access a member when the receiver might be null
+C. To compare two objects
+D. To convert a value type into a reference type
+
+Answer: B. To safely access a member when the receiver might be null
+Explanation: The ?. operator skips the member access when the receiver is null.
+
+44. What does int? x represent?
+
+A. A reference to an integer
+B. A nullable integer
+C. A constant integer
+D. A dynamic integer
+
+Answer: B. A nullable integer
+Explanation: int? is shorthand for Nullable<int> and can hold an integer or null.
+
+45. Which property checks whether a nullable value type contains a value?
+
+A. IsNull
+B. HasValue
+C. IsEmpty
+D. ValueExists
+
+Answer: B. HasValue
+Explanation: HasValue returns true when the nullable variable contains a non-null value.
+
+46. Which method returns the value of a nullable value type or its default value?
+
+A. GetValueOrDefault()
+B. GetDefault()
+C. GetValue()
+D. DefaultValue()
+
+Answer: A. GetValueOrDefault()
+Explanation: It returns the stored value, or the default value of the underlying type when null.
+
+47. Which of the following is a generic collection?
+
+A. ArrayList
+B. Hashtable
+C. List<int>
+D. Stack
+
+Answer: C. List<int>
+Explanation: List<T> is a generic collection. ArrayList and Hashtable are non-generic.
+
+48. What is the main advantage of generics?
+
+A. They remove all runtime errors
+B. They provide type safety and reduce unnecessary boxing
+C. They make every type a value type
+D. They eliminate inheritance
+
+Answer: B. They provide type safety and reduce unnecessary boxing
+Explanation: Generics provide compile-time type checking and can avoid boxing for value types.
+
+49. Which keyword is used to define a generic type parameter constraint?
+
+A. where
+B. when
+C. constraint
+D. extends
+
+Answer: A. where
+Explanation: The where clause specifies constraints on generic type parameters.
+
+50. Which statement about C# arrays is correct?
+
+A. Arrays are value types
+B. Arrays are reference types
+C. Arrays cannot store value types
+D. Arrays must have only one element
+
+Answer: B. Arrays are reference types
+Explanation: An array variable holds a reference to an array object.

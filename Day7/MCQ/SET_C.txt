@@ -1,0 +1,419 @@
+Q1. Which keyword is used to call the parent class constructor in C#?
+A) super
+B) base
+C) this
+D) parent
+Answer: B – base
+Q2. What does the following code call?
+public MyException(string msg) : base(msg)
+{
+}
+A) Parameterless constructor of the base class
+B) Parameterized constructor of the base class
+C) Derived class constructor
+D) Finalizer
+Answer: B
+Q3. Which property returns the exception message?
+
+A) Error
+B) Message
+C) Description
+D) ExceptionText
+Answer: B – Message
+Q4. Which block executes whether an exception occurs or not, subject to process termination?
+
+A) try
+B) catch
+C) finally
+D) throw
+Answer: C – finally
+Q5. What happens when a specific catch block is placed after a general catch block?
+catch(Exception ex) { }
+catch(NullReferenceException ex) { }
+
+
+A) Executes successfully
+B) Compile-time error
+C) Runtime error
+D) Both catch blocks execute
+Answer: B – Compile-time error
+Q6. Which keyword is used to explicitly throw an exception?
+
+A) throws
+B) throw
+C) exception
+D) raise
+Answer: B – throw
+Q7. In Java, which keyword is equivalent to C# base() when calling the parent constructor?
+
+A) this
+B) super
+C) parent
+D) extends
+Answer: B – super
+Q8. What is the output?
+try
+{
+    Console.WriteLine("Try");
+}
+catch(Exception ex)
+{
+    Console.WriteLine("Catch");
+}
+finally
+{
+    Console.WriteLine("Finally");
+}
+
+
+A) Try
+B) Catch
+C) Try Finally
+D) Try Catch Finally
+Answer: C – Try Finally
+Section 2: Garbage Collection and IDisposable
+Q9. Which interface is used for explicit resource management?
+
+A) IEnumerable
+B) IDisposable
+C) IEnumerator
+D) IComparable
+Answer: B – IDisposable
+Q10. Which method is required when implementing IDisposable?
+
+A) Close()
+B) Delete()
+C) Dispose()
+D) Finalize()
+Answer: C – Dispose()
+Q11. What happens when we execute obj = null?
+
+A) Dispose() is called automatically
+B) Object is immediately destroyed
+C) Reference held by obj becomes null
+D) Finalizer executes immediately
+Answer: C
+
+Q12. Who reclaims memory occupied by unreachable managed objects?
+A) Dispose()
+B) Constructor
+C) Garbage Collector
+D) Finalizer
+Answer: C – Garbage Collector
+
+Q13. What is the purpose of a finalizer?
+A) Initialize an object
+B) Perform cleanup when GC finalizes an object
+C) Allocate memory
+D) Call the base constructor
+Answer: B
+
+Q14. Which statement automatically calls Dispose() when the scope exits?
+
+A) try
+B) using
+C) new
+D) throw
+Answer: B – using
+
+Q15. What is the purpose of GC.SuppressFinalize(this)?
+A) Immediately destroys the object
+B) Prevents garbage collection
+C) Prevents the finalizer from being called
+D) Calls the constructor
+Answer: C
+
+Q16. Which statement is correct?
+A) Dispose() destroys the managed object
+B) GC releases all database connections automatically through Dispose()
+C) Dispose() releases resources; GC reclaims managed memory
+D) Dispose() and GC are the same
+Answer: C
+
+
+Q17. Can C# interfaces contain method implementations?
+
+A) No
+B) Yes, using default interface methods
+C) Only static methods
+D) Only constructors
+Answer: B
+
+Q18. Default interface methods were introduced in which C# version?
+
+A) C# 5
+B) C# 6
+C) C# 8
+D) C# 10
+Answer: C – C# 8
+
+Q19. Can we access an unimplemented default interface method directly using a class reference?
+
+A) Yes
+B) No
+C) Only using static methods
+D) Only using base keyword
+Answer: B – No
+
+Q20. Which reference can access an unoverridden default interface method?
+
+A) Class reference
+B) Interface reference
+C) Object reference only
+D) Static reference
+Answer: B
+Q21. What is explicit interface implementation?
+
+A) Implementing a method using public keyword
+B) Implementing a method using the interface name
+C) Implementing a static method
+D) Overloading a constructor
+Answer: B
+Q22. Consider the following code.
+interface IA
+{
+    void Fun();
+}
+
+class Derived : IA
+{
+    void IA.Fun()
+    {
+        Console.WriteLine("Hello");
+    }
+}
+
+
+How can we call Fun()?
+
+A) Derived obj = new Derived(); obj.Fun();
+B) IA obj = new Derived(); obj.Fun();
+C) Both A and B
+D) Neither
+Answer: B
+
+Q23. Which is an implicit interface implementation?
+
+A) void IA.Fun()
+B) private void Fun()
+C) public void Fun()
+D) static void Fun()
+Answer: C
+
+
+Q24. Can a C# class implement multiple interfaces?
+
+A) No
+B) Yes
+C) Maximum two
+D) Only if interfaces contain no methods
+Answer: B
+
+
+Section 4: Indexers, Enumerators and yield return
+Q25. Which keyword is used to declare an indexer?
+
+A) index
+B) this
+C) base
+D) get
+Answer: B – this
+Q26. Which is the correct indexer syntax?
+
+A) public int Index(int i)
+B) public int this[int i]
+C) public int index[int i]
+D) public this[int i]
+Answer: B
+Q27. Can a class have multiple indexers?
+
+A) No
+B) Yes, using overloading
+C) Only one is allowed
+D) Only if they return void
+Answer: B
+Q28. What is the purpose of the set accessor in an indexer?
+
+A) Retrieve a value
+B) Assign a value
+C) Delete an object
+D) Create an array
+Answer: B
+Q29. What is the purpose of yield return?
+
+A) Terminate a method
+B) Return elements one at a time
+C) Throw an exception
+D) Create an array
+Answer: B
+Q30. Which interface represents something that can be iterated over?
+
+A) IDisposable
+B) IEnumerable
+C) IComparable
+D) ILogger
+Answer: B – IEnumerable
+Q31. Which interface provides MoveNext() and Current?
+
+A) IEnumerable
+B) IEnumerator
+C) IDisposable
+D) IList
+Answer: B – IEnumerator
+Q32. What happens after yield return executes?
+
+A) Method terminates permanently
+B) Method pauses and preserves its execution state
+C) Application terminates
+D) Object is destroyed
+Answer: B
+Q33. Which method is used by foreach to obtain an enumerator?
+
+A) GetObject()
+B) GetEnumerator()
+C) GetCurrent()
+D) GetNext()
+Answer: B
+Q34. What is the output?
+static IEnumerable<int> GetNumbers()
+{
+    yield return 10;
+    yield return 20;
+    yield return 30;
+}
+
+foreach(int n in GetNumbers())
+    Console.Write(n + " ");
+
+
+A) 30 20 10
+B) 10 20 30
+C) 0 10 20
+D) Compile-time error
+Answer: B – 10 20 30
+Section 5: var, dynamic and ExpandoObject
+Q35. What is the type of num?
+var num = 100;
+
+
+A) dynamic
+B) object
+C) int
+D) double
+Answer: C – int
+Q36. When is the type of a var variable determined?
+
+A) Runtime
+B) Compile time
+C) Garbage collection
+D) Execution completion
+Answer: B
+Q37. When are dynamic member accesses resolved?
+
+A) Compile time
+B) Runtime
+C) Installation time
+D) Linking time
+Answer: B
+Q38. What happens here?
+var x = 10;
+x = "Hello";
+
+
+A) Executes successfully
+B) Runtime exception
+C) Compile-time error
+D) Converts string to int
+Answer: C
+Q39. What is the output?
+dynamic x = "DAC";
+Console.WriteLine(x.ToLower());
+
+
+A) DAC
+B) dac
+C) Error
+D) null
+Answer: B – dac
+
+Q40. What happens here?
+dynamic x = 100;
+Console.WriteLine(x.ToUpper());
+A) Prints 100
+B) Compile-time error
+C) RuntimeBinderException
+D) Prints UPPER
+Answer: C
+
+Q41. Which namespace contains ExpandoObject?
+A) System
+B) System.Dynamic
+C) System.Text
+D) System.IO
+Answer: B
+
+Q42. What is the main purpose of ExpandoObject?
+A) Creating fixed-size arrays
+B) Adding and removing members dynamically
+C) File handling
+D) Memory allocation
+Answer: B
+
+
+Q43. What does @ mean in this statement?
+string path = @"D:\File.json";
+A) String interpolation
+B) Verbatim string literal
+C) Dynamic string
+D) Escape character
+Answer: B
+
+
+Q44. What does \\ represent inside a normal C# string?
+A) Two actual backslashes
+B) One actual backslash
+C) New line
+D) Tab
+Answer: B
+
+Q45. What does FileMode.OpenOrCreate do?
+A) Always creates a new file
+B) Opens the file if it exists; otherwise creates it
+C) Deletes the file
+D) Opens only read-only files
+Answer: B
+
+Q46. What does FileAccess.ReadWrite specify?
+A) Read only
+B) Write only
+C) Both reading and writing
+D) Delete permission
+Answer: C
+Q47. What is [JsonPropertyName("id")] in C#?
+
+A) Annotation
+B) Attribute
+C) Interface
+D) Namespace
+Answer: B – Attribute
+Q48. Which namespace contains JsonPropertyNameAttribute?
+
+A) System.Text
+B) System.Text.Json
+C) System.Text.Json.Serialization
+D) System.IO
+Answer: C
+Q49. What is the purpose of JsonPropertyName?
+
+A) Changes the C# property type
+B) Specifies the JSON property name
+C) Deletes a JSON property
+D) Creates a JSON file
+Answer: B
+Q50. Which class is commonly used to serialize and deserialize JSON in modern .NET?
+
+A) FileStream
+B) JsonSerializer
+C) StreamReader
+D) BinaryReader
+Answer: B – JsonSerializer

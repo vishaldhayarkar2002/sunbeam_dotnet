@@ -1,0 +1,15 @@
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\bin\Debug\net10.0\06_Reflection.exe
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\bin\Debug\net10.0\06_Reflection.deps.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\bin\Debug\net10.0\06_Reflection.runtimeconfig.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\bin\Debug\net10.0\06_Reflection.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\bin\Debug\net10.0\06_Reflection.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Reflection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Reflection.AssemblyInfoInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Reflection.AssemblyInfo.cs
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Reflection.csproj.CoreCompileInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Reflection.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\refint\06_Reflection.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Reflection.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Reflection.genruntimeconfig.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\ref\06_Reflection.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\06_Reflection\obj\Debug\net10.0\06_Refle.E05628F1.Up2Date

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="01_Serialization/01_Serialization.csproj" />
+  <Project Path="02_Exception_Indexers_Enumerators/02_Exception_Indexers_Enumerators.csproj" />
+  <Project Path="03_GC_ResourceMgmt/03_GC_ResourceMgmt.csproj" />
+  <Project Path="04_Interface/04_Interface.csproj" />
+  <Project Path="05_Dynamic/05_Dynamic.csproj" />
+  <Project Path="06_Reflection/06_Reflection.csproj" />
+</Solution>

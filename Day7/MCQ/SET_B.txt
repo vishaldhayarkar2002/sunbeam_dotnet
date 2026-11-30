@@ -1,0 +1,451 @@
+# C# MCQs – Set 2
+
+### 51. Which interface is used to support iteration over a collection?
+A. IDisposable  
+B. IEnumerable  
+C. ICloneable  
+D. IComparable  
+
+**Answer: B. IEnumerable**  
+Explanation: `IEnumerable` allows a collection to be iterated using `foreach`.
+
+### 52. Which interface provides the mechanism to move through a collection?
+A. IEnumerator  
+B. IEnumerable  
+C. IList  
+D. ICollection  
+
+**Answer: A. IEnumerator**  
+Explanation: `IEnumerator` provides members such as `MoveNext()`, `Current` and `Reset()`.
+
+### 53. Which method moves an enumerator to the next element?
+A. Next()  
+B. MoveNext()  
+C. GetNext()  
+D. Forward()  
+
+**Answer: B. MoveNext()**  
+Explanation: `MoveNext()` advances the enumerator to the next element.
+
+### 54. Which keyword is used to define an event in C#?
+A. delegate  
+B. event  
+C. notify  
+D. callback  
+
+**Answer: B. event**  
+Explanation: The `event` keyword declares an event based on a delegate type.
+
+### 55. What is a delegate?
+A. A class used only for inheritance  
+B. A type-safe reference to a method  
+C. A namespace  
+D. A collection of objects  
+
+**Answer: B. A type-safe reference to a method**  
+Explanation: A delegate represents references to methods with a compatible signature.
+
+### 56. Which base class is commonly used for event data?
+A. Event  
+B. EventArgs  
+C. Delegate  
+D. ObjectEvent  
+
+**Answer: B. EventArgs**  
+Explanation: `EventArgs` is the conventional base class for event data.
+
+### 57. Is inheriting from EventArgs compulsory for every event handler?
+A. Yes, always  
+B. No  
+C. Only for static events  
+D. Only for delegates  
+
+**Answer: B. No**  
+Explanation: It is not compulsory. Custom event data commonly derives from `EventArgs`, but events can also use other argument types.
+
+### 58. Which predefined delegate is commonly used for events with no additional event data?
+A. Func  
+B. Action  
+C. EventHandler  
+D. Predicate  
+
+**Answer: C. EventHandler**  
+Explanation: `EventHandler` represents an event handler with sender and EventArgs parameters.
+
+### 59. Which keyword is used to subscribe to an event?
+A. add  
+B. +=  
+C. =  
+D. subscribe  
+
+**Answer: B. +=**  
+Explanation: The `+=` operator attaches an event handler.
+
+### 60. Which operator is used to unsubscribe from an event?
+A. -=  
+B. --  
+C. remove  
+D. =  
+
+**Answer: A. -=**  
+Explanation: The `-=` operator removes an event handler from an event.
+
+### 61. Which LINQ method filters elements based on a condition?
+A. Select()  
+B. Where()  
+C. OrderBy()  
+D. Sum()  
+
+**Answer: B. Where()**  
+Explanation: `Where()` returns elements that satisfy a specified condition.
+
+### 62. Which LINQ method sorts elements in ascending order?
+A. OrderBy()  
+B. OrderByDescending()  
+C. Select()  
+D. GroupBy()  
+
+**Answer: A. OrderBy()**  
+Explanation: `OrderBy()` sorts elements in ascending order by default.
+
+### 63. Which LINQ method sorts elements in descending order?
+A. OrderBy()  
+B. ThenBy()  
+C. OrderByDescending()  
+D. Select()  
+
+**Answer: C. OrderByDescending()**  
+Explanation: `OrderByDescending()` sorts elements from highest to lowest according to the selected key.
+
+### 64. What is the purpose of `ThenBy()`?
+A. Filter elements  
+B. Apply secondary ascending sorting  
+C. Calculate a sum  
+D. Remove duplicates  
+
+**Answer: B. Apply secondary ascending sorting**  
+Explanation: `ThenBy()` adds another ascending sort criterion after the primary ordering.
+
+### 65. Which LINQ method projects each element into a new form?
+A. Where()  
+B. Select()  
+C. Sum()  
+D. Count()  
+
+**Answer: B. Select()**  
+Explanation: `Select()` transforms each element into a new result.
+
+### 66. Which LINQ method calculates the sum of numeric values?
+A. Count()  
+B. Average()  
+C. Sum()  
+D. Max()  
+
+**Answer: C. Sum()**  
+Explanation: `Sum()` calculates the total of numeric values in a sequence.
+
+### 67. Which LINQ method returns the number of elements?
+A. Count()  
+B. Sum()  
+C. First()  
+D. Select()  
+
+**Answer: A. Count()**  
+Explanation: `Count()` returns the number of elements in a sequence, optionally satisfying a predicate.
+
+### 68. Which LINQ syntax uses the `from` and `select` keywords?
+A. Method syntax  
+B. Query syntax  
+C. Delegate syntax  
+D. Extension syntax  
+
+**Answer: B. Query syntax**  
+Explanation: LINQ query syntax resembles SQL and uses keywords such as `from`, `where` and `select`.
+
+### 69. LINQ can be used with which of the following?
+A. In-memory collections  
+B. XML data  
+C. Database entities  
+D. All of the above  
+
+**Answer: D. All of the above**  
+Explanation: LINQ supports querying in-memory collections, XML and database-related data sources through appropriate providers.
+
+### 70. Which LINQ provider is used to query in-memory collections?
+A. LINQ to SQL  
+B. LINQ to XML  
+C. LINQ to Objects  
+D. LINQ to Entities  
+
+**Answer: C. LINQ to Objects**  
+Explanation: LINQ to Objects queries collections such as arrays and lists in memory.
+
+### 71. What is an anonymous type?
+A. A type without a name explicitly declared by the programmer  
+B. A type that cannot contain properties  
+C. A static class  
+D. An abstract class  
+
+**Answer: A. A type without a name explicitly declared by the programmer**  
+Explanation: The compiler generates a type for an anonymous object created using `new { }`.
+
+### 72. Which syntax creates an anonymous object?
+A. `new object()`  
+B. `new { Id = 1, Name = "Raj" }`  
+C. `anonymous { Id = 1 }`  
+D. `object { Id = 1 }`  
+
+**Answer: B. `new { Id = 1, Name = "Raj" }`**  
+Explanation: Anonymous objects are created using object initializer-like syntax without specifying a type name.
+
+### 73. What is the default accessibility of members declared in a class?
+A. public  
+B. private  
+C. protected  
+D. internal  
+
+**Answer: B. private**  
+Explanation: Class members are private by default unless an accessibility modifier is specified.
+
+### 74. What is the default accessibility of a top-level class?
+A. public  
+B. private  
+C. internal  
+D. protected  
+
+**Answer: C. internal**  
+Explanation: A top-level class is internal by default.
+
+### 75. Which access modifier allows access within the same assembly?
+A. private  
+B. internal  
+C. protected  
+D. private protected  
+
+**Answer: B. internal**  
+Explanation: An internal member is accessible within its defining assembly.
+
+### 76. Which access modifier allows access within the class and its derived classes?
+A. private  
+B. public  
+C. protected  
+D. internal  
+
+**Answer: C. protected**  
+Explanation: Protected members are accessible within the declaring class and derived classes.
+
+### 77. Which keyword is used to overload an operator?
+A. overload  
+B. operator  
+C. override  
+D. virtual  
+
+**Answer: B. operator**  
+Explanation: The `operator` keyword declares an overloaded operator method.
+
+### 78. Which of the following operators can be overloaded in C#?
+A. +  
+B. .  
+C. ?:  
+D. sizeof  
+
+**Answer: A. +**  
+Explanation: The addition operator can be overloaded for user-defined types.
+
+### 79. If a class overloads `==`, which operator must also be overloaded?
+A. +  
+B. !=  
+C. &&  
+D. ++  
+
+**Answer: B. !=**  
+Explanation: C# requires the equality and inequality operators to be overloaded together.
+
+### 80. Which method should also be overridden when a class overloads equality operators?
+A. ToString() only  
+B. Equals() and GetHashCode()  
+C. Main()  
+D. Finalize() only  
+
+**Answer: B. Equals() and GetHashCode()**  
+Explanation: These methods should be consistent with the equality behavior of the type.
+
+### 81. Which feature allows a class to implement multiple interfaces?
+A. Multiple class inheritance  
+B. Multiple interface implementation  
+C. Multiple constructors only  
+D. Multiple namespaces  
+
+**Answer: B. Multiple interface implementation**  
+Explanation: A C# class can implement multiple interfaces, although it cannot inherit from multiple classes.
+
+### 82. Can a C# class inherit from two classes directly?
+A. Yes  
+B. No  
+C. Only if both are abstract  
+D. Only if both are sealed  
+
+**Answer: B. No**  
+Explanation: C# supports single class inheritance.
+
+### 83. Which keyword is used to define a generic class?
+A. generic  
+B. template  
+C. A type parameter such as `<T>`  
+D. typename  
+
+**Answer: C. A type parameter such as `<T>`**  
+Explanation: Generic types declare type parameters inside angle brackets, such as `class MyClass<T>`.
+
+### 84. Does C# use Java-style type erasure for generics?
+A. Yes  
+B. No  
+C. Only for value types  
+D. Only for interfaces  
+
+**Answer: B. No**  
+Explanation: .NET preserves generic type information at runtime rather than using Java-style type erasure.
+
+### 85. Which keyword is used to define a generic method?
+A. generic  
+B. A type parameter such as `<T>`  
+C. template  
+D. typeof  
+
+**Answer: B. A type parameter such as `<T>`**  
+Explanation: A generic method declares its type parameter after the method name, for example `void Display<T>()`.
+
+### 86. Which statement about `ArrayList` is correct?
+A. It is a generic collection  
+B. It stores elements as object references  
+C. It stores only integers  
+D. It is an interface  
+
+**Answer: B. It stores elements as object references**  
+Explanation: `ArrayList` is a non-generic collection that stores elements as `object`.
+
+### 87. Which collection stores key-value pairs?
+A. List<T>  
+B. Queue<T>  
+C. Dictionary<TKey,TValue>  
+D. Stack<T>  
+
+**Answer: C. Dictionary<TKey,TValue>**  
+Explanation: A dictionary stores values associated with unique keys.
+
+### 88. Which collection follows the LIFO principle?
+A. Queue  
+B. Stack  
+C. List  
+D. Dictionary  
+
+**Answer: B. Stack**  
+Explanation: Stack follows Last In, First Out.
+
+### 89. Which collection follows the FIFO principle?
+A. Stack  
+B. Queue  
+C. HashSet  
+D. SortedSet  
+
+**Answer: B. Queue**  
+Explanation: Queue follows First In, First Out.
+
+### 90. Which keyword is used to handle exceptions?
+A. try  
+B. catch  
+C. finally  
+D. All of the above  
+
+**Answer: D. All of the above**  
+Explanation: Exception handling uses `try`, `catch` and optionally `finally`.
+
+### 91. Which block generally executes whether an exception occurs or not?
+A. try  
+B. catch  
+C. finally  
+D. throw  
+
+**Answer: C. finally**  
+Explanation: The finally block normally executes after the try/catch processing, including when an exception is thrown.
+
+### 92. Which keyword is used to explicitly throw an exception?
+A. error  
+B. throw  
+C. exception  
+D. catch  
+
+**Answer: B. throw**  
+Explanation: The `throw` keyword raises an exception.
+
+### 93. Which keyword is used to create an object?
+A. class  
+B. new  
+C. object  
+D. create  
+
+**Answer: B. new**  
+Explanation: The `new` operator creates an instance of a type.
+
+### 94. Which method is the entry point of a traditional C# console application?
+A. Start()  
+B. Run()  
+C. Main()  
+D. Execute()  
+
+**Answer: C. Main()**  
+Explanation: `Main()` is the conventional entry point for a C# application.
+
+### 95. Which keyword is used to declare a method that belongs to the type rather than an instance?
+A. virtual  
+B. static  
+C. abstract  
+D. override  
+
+**Answer: B. static**  
+Explanation: Static members belong to the type itself rather than individual instances.
+
+### 96. Which assembly component contains information about the assembly name, version and referenced assemblies?
+A. IL code  
+B. Manifest  
+C. PE header  
+D. Resource section  
+
+**Answer: B. Manifest**  
+Explanation: The assembly manifest stores identity and dependency information.
+
+### 97. What does PE stand for in a .NET assembly?
+A. Program Execution  
+B. Portable Executable  
+C. Process Environment  
+D. Primary Execution  
+
+**Answer: B. Portable Executable**  
+Explanation: .NET assemblies use the Portable Executable file format.
+
+### 98. Which file extension is commonly used for a .NET class library?
+A. .txt  
+B. .dll  
+C. .html  
+D. .java  
+
+**Answer: B. .dll**  
+Explanation: A .NET class library is commonly compiled into a DLL assembly.
+
+### 99. Can a .NET application reference a DLL located outside its current solution?
+A. Yes  
+B. No  
+C. Only if the DLL is in the same project  
+D. Only if it is a system DLL  
+
+**Answer: A. Yes**  
+Explanation: A project can reference an external DLL using an appropriate assembly or file reference.
+
+### 100. Which technology allows .NET applications to run on Windows, Linux and macOS?
+A. Only .NET Framework  
+B. Modern cross-platform .NET  
+C. Only Windows Forms  
+D. Only COM  
+
+**Answer: B. Modern cross-platform .NET**  
+Explanation: Modern .NET supports cross-platform application development and execution, subject to the availability of compatible runtimes and dependencies.

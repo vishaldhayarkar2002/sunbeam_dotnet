@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "02_Exception_Indexers_Enumerators/1.0.0": {
+        "runtime": {
+          "02_Exception_Indexers_Enumerators.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "02_Exception_Indexers_Enumerators/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

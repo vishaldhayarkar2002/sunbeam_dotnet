@@ -1,0 +1,15 @@
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\bin\Debug\net10.0\03_GC_ResourceMgmt.exe
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\bin\Debug\net10.0\03_GC_ResourceMgmt.deps.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\bin\Debug\net10.0\03_GC_ResourceMgmt.runtimeconfig.json
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\bin\Debug\net10.0\03_GC_ResourceMgmt.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\bin\Debug\net10.0\03_GC_ResourceMgmt.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_ResourceMgmt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_ResourceMgmt.AssemblyInfoInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_ResourceMgmt.AssemblyInfo.cs
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_ResourceMgmt.csproj.CoreCompileInputs.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_ResourceMgmt.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\refint\03_GC_ResourceMgmt.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_ResourceMgmt.pdb
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_ResourceMgmt.genruntimeconfig.cache
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\ref\03_GC_ResourceMgmt.dll
+C:\Users\sunbeam\Desktop\codes\Day6\Day6_Soln\03_GC_ResourceMgmt\obj\Debug\net10.0\03_GC_Re.3940321E.Up2Date
