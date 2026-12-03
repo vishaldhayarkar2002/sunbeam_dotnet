@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "OMC6Zs8u3k4=",
+  "success": true,
+  "projectFilePath": "/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day10/02DemoSerialization/02DemoSerialization.csproj",
+  "expectedPackageFiles": [
+    "/Users/vishalramchandradhayarkar/.nuget/packages/microsoft.netcore.app.ref/6.0.36/microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "/Users/vishalramchandradhayarkar/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.36/microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "/Users/vishalramchandradhayarkar/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.36/microsoft.netcore.app.host.osx-arm64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

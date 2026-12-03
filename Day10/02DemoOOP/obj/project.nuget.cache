@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "I6V2UZbM4Ck=",
+  "success": true,
+  "projectFilePath": "/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day10/02DemoOOP/02DemoOOP.csproj",
+  "expectedPackageFiles": [
+    "/Users/vishalramchandradhayarkar/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "/Users/vishalramchandradhayarkar/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512",
+    "/Users/vishalramchandradhayarkar/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.34/microsoft.netcore.app.host.osx-arm64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
