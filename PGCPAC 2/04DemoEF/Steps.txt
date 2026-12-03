@@ -1,0 +1,13 @@
+﻿1. Add 4 packages required for Entity Framework Core as per last demo
+
+2. Create some database + some tables with data first
+
+3. Now create POCOs + DataContext Class using the command below
+
+4. Make sure you write your own connection string below
+
+scaffold-dbcontext "<Connection String>" Microsoft.EntityFrameworkCore.SqlServer --outputdir pocos --tables [TableNames Separated By Comma]
+
+Example:
+
+scaffold-dbcontext "Data Source=(LocalDB)\MSSQLLocalDB;Initial Catalog=Kent;Integrated Security=True" Microsoft.EntityFrameworkCore.SqlServer -outputdir pocos --tables Customers, Products 

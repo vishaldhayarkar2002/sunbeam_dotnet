@@ -1,0 +1,13 @@
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.AssemblyInfoInputs.cache
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.AssemblyInfo.cs
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.csproj.CoreCompileInputs.cache
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.sourcelink.json
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/bin/Debug/net11.0/MathLib.deps.json
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/bin/Debug/net11.0/MathLib.dll
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/bin/Debug/net11.0/MathLib.pdb
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.dll
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/refint/MathLib.dll
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.pdb
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/ref/MathLib.dll
+/Users/vishalramchandradhayarkar/Documents/CDAC/dotnet/Day1/codes/MathSoln/MathLib/obj/Debug/net11.0/MathLib.csproj.Up2Date

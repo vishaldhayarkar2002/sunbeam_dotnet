@@ -1,0 +1,24 @@
+
+1. Pending Class Work ( if any )
+
+2. EF Core : Code First / Model First Approach 
+   [Refer 03DemoEF]
+   [Add-Migration, Update-Database]
+
+3. EF Core : Database First Approach 
+   [Refer 04DemoEF | Scaffod-DBContext Command]
+
+4. Try testing - LINQ has differed execution .
+   [Refer 03DemoEF : 
+    Data Added in collection as 'Frank' 
+    - is visible / not visible ]
+
+---------------------------------------------
+
+Next Session: MVC Why, How, Life Cycle
+	     - Reflection, PDF OOP Code
+ 
+
+
+
+

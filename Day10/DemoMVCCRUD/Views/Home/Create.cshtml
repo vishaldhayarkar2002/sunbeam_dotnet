@@ -1,0 +1,39 @@
+﻿<html>
+<head>
+    <title>Create</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+<body class="container" style="margin-top:20px">
+   <form action="/Home/AfterCreate" method="post">
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped text-center">
+                <tbody>
+
+                    <tr>
+                        <td>Name</td>
+                        <td>
+                            <input type="text"
+                                   class="form-control"
+                                   name="Name" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Address</td>
+                        <td>
+                            <input type="text"
+                                   class="form-control"
+                                   name="Address" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <input type="submit" value="Submit" class="btn btn-success" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+   </form>
+</body>
+</html>

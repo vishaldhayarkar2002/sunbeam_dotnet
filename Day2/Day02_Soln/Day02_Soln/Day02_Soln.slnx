@@ -5,4 +5,5 @@
   <Project Path="04_Boxing/04_Boxing.csproj" />
   <Project Path="05_Methods/05_Methods.csproj" />
   <Project Path="06_Inheritance/06_Inheritance.csproj" />
+  <Project Path="TestVishal/TestVishal.csproj" />
 </Solution>
