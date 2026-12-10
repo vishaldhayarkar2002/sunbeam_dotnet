@@ -1,0 +1,3 @@
+﻿EF related Command:
+
+Scaffold-DbContext "Data Source=(LocalDB)\MSSQLLocalDB;Initial Catalog=SBDB;Integrated Security=True;Encrypt=True" Microsoft.EntityFrameworkCore.SqlServer -outputdir Models

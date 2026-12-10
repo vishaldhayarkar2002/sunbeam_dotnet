@@ -1,0 +1,49 @@
+﻿@{
+    // Layout = "FirstMaster";
+    Layout = ViewBag.MasterPage;
+}
+
+<form action="/Home/Create" method="post">
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped text-center">
+                <tbody>
+
+                    <tr>
+                        <td>Name</td>
+                        <td>
+                           @*  <input type="text"
+                                   class="form-control"
+                                   name="Name" /> *@
+@*                             @Html.TextBox("Name", null, new { @class = "form-control" }) *@
+                            
+                        @Html.TextBox("Name")
+                        <br />
+                            <div style="color:red">
+
+                                @Html.ValidationMessage("Name")
+            </div>
+                            </td>
+                    </tr>
+                    <tr>
+                        <td>Address</td>
+                        <td>
+                      @*       <input type="text"
+                                   class="form-control"
+                            name="Address" />*@
+
+                            @Html.TextBox("Address")
+                            <br />
+                           <div style="color:red">
+                                @Html.ValidationMessage("Address")
+                           </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <input type="submit" value="Submit" class="btn btn-success" />
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+   </form>

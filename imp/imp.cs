@@ -45,3 +45,7 @@ matrix.GetLength(1); // Number of columns
 // Memory	        Single contiguous block	            Multiple separate arrays
 // Access Syntax	matrix[row, col]	                jagged[row][col]
 // Looping	        matrix.GetLength(0) / GetLength(1)	jagged.Length / jagged[i].Length
+
+// GC Modes
+// - Workstation GC – Optimized for desktop applications.
+// - Server GC – Optimized for high-throughput server applications.

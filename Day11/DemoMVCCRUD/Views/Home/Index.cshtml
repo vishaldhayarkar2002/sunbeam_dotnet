@@ -1,0 +1,44 @@
+﻿<html>
+    <head>
+        <title>Home</title>
+        <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"/>
+        <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+    </head>
+    <body class="container" style="margin-top:20px">
+    <a href="/Login/SignOut" class="btn btn-info">Logout</a>
+
+    <a href="/Home/Create" class="btn btn-primary">Add Record</a>
+        <hr/>
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped text-center">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Name</th>
+                        <th>Address</th>
+                        <th>Edit Here</th>
+                    <th>Delete Here</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var emp in Model)
+                    {
+                        <tr>
+                            <td>@emp.No</td>
+                            <td>@emp.Name</td>
+                            <td>@emp.Address</td>
+                            <td>
+                                <a href="/Home/Edit/@emp.No"
+                                   class="btn btn-warning">Edit</a>
+                            </td>
+                        <td>
+                            <a href="/Home/Delete/@emp.No"
+                               class="btn btn-danger">Delete</a>
+                        </td>
+                        </tr>
+                    }
+                </tbody>
+                </table>
+        </div>
+    </body>
+</html>

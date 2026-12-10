@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+<body class="container" style="margin-top:20px; background-color: aquamarine">
+    <img src="~/images/logo.png" class="img-fluid"/> 
+    
+    <hr />
+        <a href="/Home/Index">Home</a> |
+        <a href="/Home/About">About Us</a> |
+        <a href="/Home/Contact">Contact Us</a> |
+    <a href="/Login/SignOut" class="btn btn-info">Logout</a>
+    <hr />
+    @RenderBody()
+    <hr />
+    <footer>
+        <center>
+            <p>Copyright &copy; 2024 - DemoMVC</p>
+        </center>
+    </footer>
+    <hr />
+
+    @RenderSection("Ad",false)
+
+</body>
+</html>
